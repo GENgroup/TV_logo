@@ -96,7 +96,7 @@
         {
           "name": "ТНТ",
           "type": "stream",
-          "url": "http://ab04f03c.ucomist.net/iptv/237WGNXDPFLZAL8HDFPKFPQA/10024/index.m3u8",
+          "url": "https://streaming.thestream.cyou/live/38-req_offset_28000000-req_window_0-1k_v5.m3u8",
           "logo": "https://github.com/GENgroup/TV_logo/blob/main/%D0%A2%D0%9D%D0%A2.png?raw=true",
           "disabled": false,
           "epgSource": "",
@@ -162,7 +162,7 @@
         {
           "name": "Мосфильм. Золотая коллекция",
           "type": "stream",
-          "url": "https://fs.uplink.kz/mosfilm/tracks-v1a1/mono.ts.m3u8?token=onlinetv",
+          "url": "http://185.121.1.163:8083/Mosfilm/index.m3u8",
           "logo": "https://github.com/GENgroup/TV_logo/blob/main/%D0%9C%D0%BE%D1%81%D1%84%D0%B8%D0%BB%D1%8C%D0%BC.png?raw=true",
           "disabled": false,
           "epgSource": "",
@@ -904,7 +904,7 @@
         {
           "name": "Соловьёв Live",
           "type": "stream",
-          "url": "https://stream.smotrim.ru/hls2/solovievlive/playlist_6.m3u8",
+          "url": "https://stream.smotrim.ru/hls/solovievlive/playlist.m3u8?entity=channel&id=292&sign=83652f1317ad220efe74a7606d9a7f37",
           "logo": "https://github.com/GENgroup/TV_logo/blob/main/%D0%A1%D0%BE%D0%BB%D0%BE%D0%B2%D1%8C%D1%91%D0%B2%20Live.png?raw=true",
           "disabled": false,
           "epgSource": "",
